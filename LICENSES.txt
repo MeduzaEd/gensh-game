@@ -1,0 +1,9 @@
+GENSH — third-party materials
+
+Human Base Meshes (Blender Studio) — CC0. Used as the starting form of the bodies. https://www.blender.org/download/demo-files/
+CMU Graphics Lab Motion Capture Database — free for research and commercial use. Part of the animations. http://mocap.cs.cmu.edu
+MediaPipe Face Landmarker (Google) — Apache License 2.0. Finds the face on a picture for the character editor. https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker
+Microsoft.Data.Sqlite, SQLitePCLRaw — MIT / Apache 2.0; SQLite — public domain. Server storage.
+Unity engine and packages — Unity Companion License.
+
+Heads, hair, clothes, skeletons, buildings, animals, world, shaders, sounds, music, icons and code were made for this project.
