@@ -1,16 +1,20 @@
-# GENSH
+# Whalewind
 
-Аниме-MMO в готическом мире: замки, города, рейды, кланы и базы.
+Аниме-MMO: девять земель вокруг Иггдрасиля, полёты на небесных китах, города восьми народов, рейды, кланы и базы, которые строятся вручную.
+
+Свершения со всех серверов сходятся в одну Хронику мира.
 
 ## Играть
-- **Windows:** скачайте [GENSH-Launcher.zip](https://github.com/MeduzaEd/gensh-game/releases/download/play/GENSH-Launcher.zip), распакуйте и запустите `GenshLauncher.exe`. Он сам скачает игру и будет обновлять её.
-- **Android 10+:** [GENSH.apk](https://github.com/MeduzaEd/gensh-game/releases/download/play/GENSH.apk).
+- **Windows:** скачайте [WhalewindLauncher.exe](https://github.com/MeduzaEd/gensh-game/releases/download/play/WhalewindLauncher.exe) и запустите. Это один файл: он предложит папку, скачает игру, сделает ярлык и дальше обновляет и её, и себя. Если браузер не пускает, есть [тот же файл в архиве](https://github.com/MeduzaEd/gensh-game/releases/download/play/Whalewind-Launcher.zip).
+- **Android 10+:** [Whalewind.apk](https://github.com/MeduzaEd/gensh-game/releases/download/play/Whalewind.apk).
 
 Windows может предупредить о неизвестном издателе: у лаунчера нет платного сертификата. Каждый файл игры проверяется по подписи разработчика.
 
+**Аккаунт:** регистрация в самой игре. После неё показывается ключ восстановления: сохраните его, он вернёт аккаунт, если забудете пароль. Разработчики не спрашивают пароль, ключ и коды.
+
 ## Свой сервер
 1. Запустите лаунчер один раз, чтобы скачалась игра.
-2. В той же папке выполните `GenshLauncher.exe --server`. Появится `ServerData/server.json`.
+2. В той же папке выполните `WhalewindLauncher.exe --server`. Появится `ServerData/server.json`.
 3. В `server.json` впишите имя (`name`), короткий `id`, `"bind": "0.0.0.0"`, порт и `"publicHost": "auto"`, откройте этот UDP-порт на роутере и запустите снова.
 
 Сервер сам узнаёт о новых версиях, предупреждает игроков, сохраняется, обновляется и запускается опять. Плановые закрытия и объявления он читает отсюда же.
