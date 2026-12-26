@@ -1,0 +1,13 @@
+{
+  "id":"home",
+  "name":"Лунария",
+  "region":"RU",
+  "host":"5.76.36.165",
+  "port":6767,
+  "online":0,
+  "cap":500,
+  "mail":true,
+  "key":"B55B92392710D52BFE197DC6685BEABB",
+  "version":6,
+  "updated":"2026-12-26T13:54:17.3319939Z"
+}
