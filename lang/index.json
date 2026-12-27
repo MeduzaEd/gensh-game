@@ -1,0 +1,39 @@
+{
+  "version": 1798367125,
+  "langs": [
+    {
+      "id": "ru",
+      "name": "Русский",
+      "file": "ru.bin",
+      "sha256": "C6AF22F96EE8CB4B6F526F1D204478FA4DBDADCF7AC3A694D8551AD1F13CC14F",
+      "size": 6,
+      "elsewhere": false,
+      "countries": [
+        "RU",
+        "BY",
+        "KZ",
+        "KG",
+        "TJ",
+        "TM",
+        "UZ",
+        "AM",
+        "AZ",
+        "MD"
+      ],
+      "system": [
+        "Russian",
+        "Belarusian"
+      ]
+    },
+    {
+      "id": "en",
+      "name": "English",
+      "file": "en.bin",
+      "sha256": "A03DE84D339A7A844772FA0ABE83BA6DF8234DD3C10CF146BE241D998D85D839",
+      "size": 150756,
+      "elsewhere": true,
+      "countries": [],
+      "system": []
+    }
+  ]
+}
