@@ -113,7 +113,7 @@ footer a{padding:8px 0}
       <a class="btn main" data-os="win" href="https://github.com/MeduzaEd/gensh-game/releases/download/play/WhalewindLauncher.exe" data-t="getWin">Скачать для Windows</a>
       <a class="btn" data-os="droid" href="https://github.com/MeduzaEd/gensh-game/releases/download/play/Whalewind.apk" data-t="getDroid">Скачать для Android</a>
     </div>
-    <p class="ver" id="apple" data-t="apple" hidden>Версии для iPhone и Mac пока нет.</p>
+    <p class="ver" id="apple" data-t="apple" hidden>Версия для iPhone готовится. Пока играть можно на Windows и Android.</p>
     <p class="ver" id="ver" hidden></p>
   </main>
 </div>
@@ -157,10 +157,15 @@ footer a{padding:8px 0}
   </div>
 </section>
 
+<section class="keep" id="newsBox" hidden>
+  <h2>Что нового</h2>
+  <div><p id="news"></p></div>
+</section>
+
 <section class="keep">
   <h2 data-t="acc">Аккаунт</h2>
   <div>
-    <p data-t="acc1">Регистрация проходит в самой игре. После неё появится ключ восстановления: сохраните его, он вернёт аккаунт, если вы забудете пароль.</p>
+    <p data-t="acc1">Регистрация проходит в самой игре: укажите почту, на неё придёт код. После этого появится ключ восстановления. Сохраните его, он вернёт аккаунт, если вы забудете пароль.</p>
     <p data-t="acc2">Мы никогда не спрашиваем пароль, ключ или коды. Скачивайте игру только с этой страницы.</p>
   </div>
 </section>
@@ -176,7 +181,7 @@ footer a{padding:8px 0}
     title:"Whalewind: free anime MMO for Windows and Android",
     navInstall:"Install",navViews:"In the game",
     lead:"An anime MMO about nine lands around Yggdrasil. Fly on sky whales, live in the cities of eight peoples, build a base with your clan and go down into dungeons a hundred floors deep. Free to play.",
-    getWin:"Download for Windows",getDroid:"Download for Android",apple:"There is no iPhone or Mac version yet.",
+    getWin:"Download for Windows",getDroid:"Download for Android",apple:"The iPhone version is in the works. For now you can play on Windows and Android.",
     install:"How to install",winNeed:"Windows 10 or 11, 64-bit",winBtn:"Download the launcher",
     win1:"Run WhalewindLauncher.exe.",
     win2:"Windows may warn about an unknown publisher, because the launcher has no paid certificate. Choose “More info”, then “Run anyway”.",
@@ -189,7 +194,7 @@ footer a{padding:8px 0}
     views:"In the game",
     v1:"A sky whale above the snow",v2:"Star Leaf, a city under the white tree",v3:"Sahrab among the red cliffs",v4:"Autumn in Amber",v5:"The lord of the sixtieth floor",v6:"Lunaria across the lake",
     acc:"Your account",
-    acc1:"You sign up inside the game. It then shows a recovery key: keep it, because it brings your account back if you forget the password.",
+    acc1:"You sign up inside the game: give your e-mail and a code comes to it. The game then shows a recovery key: keep it, because it brings your account back if you forget the password.",
     acc2:"We never ask for your password, key or codes. Download the game only from this page.",
     fGit:"GitHub page",fLic:"Third-party materials"
   },ru={title:document.title},all=document.querySelectorAll("[data-t]"),note=null,cur;
@@ -199,6 +204,7 @@ footer a{padding:8px 0}
     if(!note)return;
     var d=/^(\d{4})\.(\d\d)\.(\d\d)/.exec(note.version||""),mb=Math.round(note.size/1e6);
     if(d){$("ver").hidden=false;$("ver").textContent=cur==="ru"?"Обновлено "+d[3]+"."+d[2]+"."+d[1]:"Updated "+new Date(+d[1],d[2]-1,+d[3]).toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"})}
+    var n=(note.notes||"").trim();$("newsBox").hidden=cur!=="ru"||!n;$("news").textContent=n;
     if(mb>0)$("apkSize").textContent=cur==="ru"?", файл "+mb+" МБ":", "+mb+" MB file";
   }
   function set(l){
