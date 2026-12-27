@@ -1,0 +1,25 @@
+{
+  "version": 1798367129,
+  "ads": [
+    {
+      "id": "friends",
+      "image": "friends.jpg",
+      "sha256": "FEB4A4CB1DBD7812A2DCD1DCEE0326BE7B0C256A7CC3471EE4EE109414CEB6D8",
+      "size": 135149,
+      "url": "https://github.com/MeduzaEd/gensh-game",
+      "until": "",
+      "seconds": 15,
+      "texts": [
+        {
+          "lang": "ru",
+          "text": "Вместе веселее: позовите друзей в Whalewind"
+        },
+        {
+          "lang": "en",
+          "text": "Better together: call your friends to Whalewind"
+        }
+      ],
+      "countries": []
+    }
+  ]
+}
