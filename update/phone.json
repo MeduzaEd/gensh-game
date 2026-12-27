@@ -1,8 +1,8 @@
 {
     "version":  "2026.12.26.2324",
-    "code":  104430,
-    "url":  "https://github.com/MeduzaEd/gensh-game/releases/download/play/Whalewind-104430.apk",
-    "size":  94337279,
-    "sha256":  "b2c43a2325501ee6a8164b51a581a81815845379fc35f921cb8ff5b55553a9a3",
-    "notes":  "Игра для телефона стала лёгкой: APK меньше 100 МБ. Мир докачивается при первом запуске, а потом обновления скачивают только то, что изменилось. Лучше по Wi-Fi."
+    "code":  104433,
+    "url":  "https://github.com/MeduzaEd/gensh-game/releases/download/play/Whalewind-104433.apk",
+    "size":  94346183,
+    "sha256":  "547a4812604d571b8fac70503cadeb131b83b5238e116586560a9f3c49f8c49d",
+    "notes":  "Телефон видит сервер и из домашней сети. APK меньше 100 МБ: мир докачивается при первом запуске, а потом скачивается только то, что изменилось."
 }
