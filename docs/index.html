@@ -20,7 +20,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--deep);color:var(--foam);font:400 17px/1.55 var(--sans);-webkit-text-size-adjust:100%}
 a{color:inherit;text-underline-offset:.2em}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gate);outline-offset:3px;border-radius:6px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gate);outline-offset:3px;border-radius:6px}
 img{display:block;max-width:100%}
 h1,h2,h3,p,ol{margin:0}
 [hidden]{display:none!important}
@@ -66,9 +66,6 @@ li{padding-left:.35em}
 li+li{margin-top:12px}
 li::marker{color:var(--gate);font-weight:650;font-variant-numeric:tabular-nums}
 .also{margin-top:22px;color:var(--mist);font-size:16px;max-width:36em}
-details{margin-top:14px;color:var(--mist);font-size:16px}
-summary{cursor:pointer;padding:8px 0}
-code{font:14px/1.5 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
 
 /* виды из игры */
 .views{padding:0 var(--pad) 88px}
@@ -143,10 +140,6 @@ footer a{padding:8px 0}
         <li data-t="droid2">Если телефон спросит, разрешите браузеру устанавливать приложения.</li>
         <li data-t="droid3">При первом запуске игра докачает мир. Лучше делать это по Wi-Fi.</li>
       </ol>
-      <details id="shaBox" hidden>
-        <summary data-t="sha">Контрольная сумма APK (SHA-256)</summary>
-        <code id="sha"></code>
-      </details>
     </div>
   </div>
 </section>
@@ -191,7 +184,7 @@ footer a{padding:8px 0}
     droid1:"Open the downloaded file, Whalewind.apk.",
     droid2:"If the phone asks, allow your browser to install apps.",
     droid3:"On first start the game downloads its world. Wi-Fi is best for that.",
-    sha:"APK checksum (SHA-256)",views:"In the game",
+    views:"In the game",
     v1:"A sky whale carries heroes over the mountains",v2:"A city among pink meadows",v3:"A fight deep in the labyrinth",v4:"A caravan in the Amber Forest",
     acc:"Your account",
     acc1:"You sign up inside the game. It then shows a recovery key: keep it, because it brings your account back if you forget the password.",
@@ -205,7 +198,6 @@ footer a{padding:8px 0}
     var d=/^(\d{4})\.(\d\d)\.(\d\d)/.exec(note.version||""),mb=Math.round(note.size/1e6);
     if(d){$("ver").hidden=false;$("ver").textContent=cur==="ru"?"Обновлено "+d[3]+"."+d[2]+"."+d[1]:"Updated "+new Date(+d[1],d[2]-1,+d[3]).toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"})}
     if(mb>0)$("apkSize").textContent=cur==="ru"?", файл "+mb+" МБ":", "+mb+" MB file";
-    if(/^[0-9a-f]{64}$/.test(note.sha256||"")){$("shaBox").hidden=false;$("sha").textContent=note.sha256}
   }
   function set(l){
     cur=l;var t=l==="ru"?ru:en;document.documentElement.lang=l;document.title=t.title;
