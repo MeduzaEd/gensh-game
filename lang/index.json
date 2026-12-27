@@ -1,5 +1,5 @@
 {
-  "version": 1798369954,
+  "version": 1798375775,
   "langs": [
     {
       "id": "ru",
@@ -29,8 +29,8 @@
       "id": "en",
       "name": "English",
       "file": "en.bin",
-      "sha256": "A60A6720E70C4E9C79A0BC2F346CB413D77A346C400ED9BA9DBFA397DEF1A52C",
-      "size": 150857,
+      "sha256": "4670CED1AC59E0D327DADFDECEB4A565376F650D0532986AEBEBBFB429A90FE5",
+      "size": 151222,
       "elsewhere": true,
       "countries": [],
       "system": []
