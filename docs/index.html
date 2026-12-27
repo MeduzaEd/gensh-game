@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Whalewind: скачать аниме-MMO для Windows и Android</title>
+<meta name="description" content="Бесплатная аниме-MMO: девять земель вокруг Иггдрасиля, небесные киты, города восьми народов, рейды и подземелья. Лаунчер для Windows и APK для Android.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Whalewind">
+<meta property="og:description" content="Аниме-MMO про девять земель и небесных китов. Windows и Android, бесплатно.">
+<meta property="og:image" content="https://meduzaed.github.io/gensh-game/img/hero.jpg">
+<meta property="og:url" content="https://meduzaed.github.io/gensh-game/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#16405f">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--ink:#0f2c42;--deep:#123750;--water:#1b5479;--foam:#eaf3f8;--mist:#b9d3e2;--gate:#f3c566;--line:rgba(234,243,248,.22);
+  --sans:"Segoe UI Variable Display","Segoe UI",Roboto,"Helvetica Neue",system-ui,sans-serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--foam);font:400 17px/1.55 var(--sans);-webkit-text-size-adjust:100%}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gate);outline-offset:3px;border-radius:6px}
+img{display:block;max-width:100%}
+h1,h2,h3,p,ol{margin:0}
+[hidden]{display:none!important}
+
+/* небо: заголовок стоит на нём, город внизу */
+.sky{position:relative;min-height:min(100svh,860px);display:flex;flex-direction:column;color:var(--ink);isolation:isolate;overflow:hidden}
+.sky>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 60%;z-index:-2}
+.sky::after{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(to top,var(--water) 0,rgba(27,84,121,0) 17%),
+  linear-gradient(100deg,rgba(226,241,250,.9) 0,rgba(226,241,250,.62) 34%,rgba(226,241,250,0) 62%)}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px var(--pad)}
+header nav{display:flex;gap:22px;font-size:16px}
+header nav a{text-decoration:none;padding:10px 0}
+header nav a:hover{text-decoration:underline}
+.lang{font:600 15px var(--sans);color:var(--ink);background:rgba(255,255,255,.55);border:0;border-radius:99px;min-height:44px;padding:0 18px;cursor:pointer}
+.lang:hover{background:#fff}
+.lead{padding:clamp(20px,7vh,84px) var(--pad) 120px;max-width:820px}
+h1{font-size:clamp(46px,9.4vw,104px);line-height:1;font-weight:700;letter-spacing:.035em;margin-left:-.04em}
+.lead p{font-size:clamp(18px,2.1vw,22px);line-height:1.5;max-width:31em;margin-top:20px;text-wrap:pretty}
+.get{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:12px;font-weight:650;font-size:18px;text-decoration:none;transition:background-color .15s,color .15s}
+.sky .btn{background:rgba(255,255,255,.72);color:var(--ink)}
+.sky .btn:hover{background:#fff}
+.sky .btn.main{background:var(--ink);color:#fff}
+.sky .btn.main:hover{background:#1c4767}
+.lead .ver{font-size:16px;margin-top:16px}
+
+/* вода: установка */
+.water{background:linear-gradient(var(--water),var(--deep) 70%);padding:64px var(--pad) 84px}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.15;font-weight:650;text-wrap:balance}
+.ways{display:grid;grid-template-columns:1fr 1fr;margin-top:40px}
+.way{padding-right:clamp(24px,4vw,64px)}
+.way+.way{padding:0 0 0 clamp(24px,4vw,64px);border-left:1px solid var(--line)}
+.ways.phone .way:last-child{order:-1}
+.ways.phone .way{padding:0 clamp(24px,4vw,64px) 0 0;border-left:0}
+.ways.phone .way:first-child{padding:0 0 0 clamp(24px,4vw,64px);border-left:1px solid var(--line)}
+h3{font-size:24px;font-weight:650}
+.need{color:var(--mist);margin-top:4px}
+.way .btn{background:var(--gate);color:#2b1d02;margin:22px 0 28px}
+.way .btn:hover{background:#ffd98a}
+ol{padding-left:1.35em;max-width:34em}
+li{padding-left:.35em}
+li+li{margin-top:12px}
+li::marker{color:var(--gate);font-weight:650;font-variant-numeric:tabular-nums}
+.also{margin-top:22px;color:var(--mist);font-size:16px;max-width:36em}
+details{margin-top:14px;color:var(--mist);font-size:16px}
+summary{cursor:pointer;padding:8px 0}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+
+/* виды из игры */
+.views{padding:0 var(--pad) 88px}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:28px 20px;margin-top:36px}
+figure{margin:0;grid-column:span 3}
+figure img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:var(--water)}
+figcaption{margin-top:10px;color:var(--mist);font-size:16px}
+.keep{border-top:1px solid var(--line);padding:56px var(--pad) 64px;display:grid;grid-template-columns:1fr 1.5fr;gap:24px clamp(24px,5vw,72px)}
+.keep p{max-width:38em}
+.keep p+p{margin-top:14px}
+footer{border-top:1px solid var(--line);padding:26px var(--pad) 40px;display:flex;flex-wrap:wrap;gap:8px 28px;color:var(--mist);font-size:16px}
+footer a{padding:8px 0}
+
+@media (max-width:760px){
+  .sky{min-height:min(100svh,760px)}
+  .sky>img{object-position:60% 100%}
+  .sky::after{background:linear-gradient(to top,var(--water) 0,rgba(27,84,121,0) 14%),linear-gradient(to bottom,rgba(226,241,250,.92) 0,rgba(226,241,250,.8) 48%,rgba(226,241,250,0) 78%)}
+  header nav a{display:none}
+  header{justify-content:flex-end}
+  .lead{padding-top:4px;padding-bottom:200px}
+  .get .btn{width:100%}
+  .water{padding-top:44px;padding-bottom:64px}
+  .ways,.keep{grid-template-columns:1fr}
+  .way,.way+.way,.ways.phone .way,.ways.phone .way:first-child{padding:0;border-left:0}
+  .way+.way,.ways.phone .way:first-child{border-top:1px solid var(--line);padding-top:36px;margin-top:40px}
+  .ways.phone .way:last-child{border-top:0;padding-top:0;margin-top:0}
+  .way .btn{width:100%}
+  figure{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="sky">
+  <img src="img/hero.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+  <header>
+    <nav><a href="#install" data-t="navInstall">Установка</a><a href="#views" data-t="navViews">Виды из игры</a></nav>
+    <button class="lang" type="button" id="lang" lang="en">English</button>
+  </header>
+  <main class="lead">
+    <h1>Whalewind</h1>
+    <p data-t="lead">Аниме-MMO про девять земель вокруг Иггдрасиля. Летайте на небесных китах, живите в городах восьми народов, стройте базу с кланом и спускайтесь в подземелья. Бесплатно.</p>
+    <div class="get">
+      <a class="btn main" data-os="win" href="https://github.com/MeduzaEd/gensh-game/releases/download/play/WhalewindLauncher.exe" data-t="getWin">Скачать для Windows</a>
+      <a class="btn" data-os="droid" href="https://github.com/MeduzaEd/gensh-game/releases/download/play/Whalewind.apk" data-t="getDroid">Скачать для Android</a>
+    </div>
+    <p class="ver" id="apple" data-t="apple" hidden>Версии для iPhone и Mac пока нет.</p>
+    <p class="ver" id="ver" hidden></p>
+  </main>
+</div>
+
+<section class="water" id="install">
+  <h2 data-t="install">Как установить</h2>
+  <div class="ways" id="ways">
+    <div class="way">
+      <h3>Windows</h3>
+      <p class="need" data-t="winNeed">Windows 10 или 11, 64 бита</p>
+      <a class="btn" href="https://github.com/MeduzaEd/gensh-game/releases/download/play/WhalewindLauncher.exe" data-t="winBtn">Скачать лаунчер</a>
+      <ol>
+        <li data-t="win1">Запустите WhalewindLauncher.exe.</li>
+        <li data-t="win2">Windows может предупредить о неизвестном издателе: у лаунчера нет платного сертификата. Нажмите «Подробнее», затем «Выполнить в любом случае».</li>
+        <li data-t="win3">Выберите папку. Лаунчер скачает игру, сделает ярлык и дальше будет обновлять её сам.</li>
+      </ol>
+      <p class="also"><span data-t="winZip">Браузер не даёт скачать файл?</span> <a href="https://github.com/MeduzaEd/gensh-game/releases/download/play/Whalewind-Launcher.zip" data-t="winZipA">Возьмите его в архиве</a>.</p>
+    </div>
+    <div class="way">
+      <h3>Android</h3>
+      <p class="need"><span data-t="droidNeed">Android 10 или новее</span><span id="apkSize"></span></p>
+      <a class="btn" href="https://github.com/MeduzaEd/gensh-game/releases/download/play/Whalewind.apk" data-t="droidBtn">Скачать APK</a>
+      <ol>
+        <li data-t="droid1">Откройте скачанный файл Whalewind.apk.</li>
+        <li data-t="droid2">Если телефон спросит, разрешите браузеру устанавливать приложения.</li>
+        <li data-t="droid3">При первом запуске игра докачает мир. Лучше делать это по Wi-Fi.</li>
+      </ol>
+      <details id="shaBox" hidden>
+        <summary data-t="sha">Контрольная сумма APK (SHA-256)</summary>
+        <code id="sha"></code>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="views" id="views">
+  <h2 data-t="views">Виды из игры</h2>
+  <div class="grid">
+    <figure><img src="img/whale.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-t="v1">Небесный кит несёт героев через горы</figcaption></figure>
+    <figure><img src="img/town.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-t="v2">Город в розовых лугах</figcaption></figure>
+    <figure><img src="img/boss.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-t="v3">Бой в глубине лабиринта</figcaption></figure>
+    <figure><img src="img/road.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-t="v4">Караван в Янтарном лесу</figcaption></figure>
+  </div>
+</section>
+
+<section class="keep">
+  <h2 data-t="acc">Аккаунт</h2>
+  <div>
+    <p data-t="acc1">Регистрация проходит в самой игре. После неё появится ключ восстановления: сохраните его, он вернёт аккаунт, если вы забудете пароль.</p>
+    <p data-t="acc2">Мы никогда не спрашиваем пароль, ключ или коды. Скачивайте игру только с этой страницы.</p>
+  </div>
+</section>
+
+<footer>
+  <a href="https://github.com/MeduzaEd/gensh-game#свой-сервер" data-t="fServer">Свой сервер</a>
+  <a href="https://github.com/MeduzaEd/gensh-game" data-t="fGit">Страница на GitHub</a>
+  <a href="https://github.com/MeduzaEd/gensh-game/blob/main/LICENSES.txt" data-t="fLic">Использованные материалы</a>
+</footer>
+
+<script>
+(function(){
+  var en={
+    title:"Whalewind: free anime MMO for Windows and Android",
+    navInstall:"Install",navViews:"In the game",
+    lead:"An anime MMO about nine lands around Yggdrasil. Fly on sky whales, live in the cities of eight peoples, build a base with your clan and go down into the dungeons. Free to play.",
+    getWin:"Download for Windows",getDroid:"Download for Android",apple:"There is no iPhone or Mac version yet.",
+    install:"How to install",winNeed:"Windows 10 or 11, 64-bit",winBtn:"Download the launcher",
+    win1:"Run WhalewindLauncher.exe.",
+    win2:"Windows may warn about an unknown publisher, because the launcher has no paid certificate. Choose “More info”, then “Run anyway”.",
+    win3:"Pick a folder. The launcher downloads the game, makes a shortcut and keeps it up to date.",
+    winZip:"Browser blocks the file?",winZipA:"Get it as a zip",
+    droidNeed:"Android 10 or newer",droidBtn:"Download the APK",
+    droid1:"Open the downloaded file, Whalewind.apk.",
+    droid2:"If the phone asks, allow your browser to install apps.",
+    droid3:"On first start the game downloads its world. Wi-Fi is best for that.",
+    sha:"APK checksum (SHA-256)",views:"In the game",
+    v1:"A sky whale carries heroes over the mountains",v2:"A city among pink meadows",v3:"A fight deep in the labyrinth",v4:"A caravan in the Amber Forest",
+    acc:"Your account",
+    acc1:"You sign up inside the game. It then shows a recovery key: keep it, because it brings your account back if you forget the password.",
+    acc2:"We never ask for your password, key or codes. Download the game only from this page.",
+    fServer:"Run your own server",fGit:"GitHub page",fLic:"Third-party materials"
+  },ru={title:document.title},all=document.querySelectorAll("[data-t]"),note=null,cur;
+  all.forEach(function(e){ru[e.dataset.t]=e.textContent});
+  function $(i){return document.getElementById(i)}
+  function about(){
+    if(!note)return;
+    var d=/^(\d{4})\.(\d\d)\.(\d\d)/.exec(note.version||""),mb=Math.round(note.size/1e6);
+    if(d){$("ver").hidden=false;$("ver").textContent=cur==="ru"?"Обновлено "+d[3]+"."+d[2]+"."+d[1]:"Updated "+new Date(+d[1],d[2]-1,+d[3]).toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"})}
+    if(mb>0)$("apkSize").textContent=cur==="ru"?", файл "+mb+" МБ":", "+mb+" MB file";
+    if(/^[0-9a-f]{64}$/.test(note.sha256||"")){$("shaBox").hidden=false;$("sha").textContent=note.sha256}
+  }
+  function set(l){
+    cur=l;var t=l==="ru"?ru:en;document.documentElement.lang=l;document.title=t.title;
+    all.forEach(function(e){e.textContent=t[e.dataset.t]});
+    var b=$("lang");b.textContent=l==="ru"?"English":"Русский";b.lang=l==="ru"?"en":"ru";about();
+  }
+  var kept=null;try{kept=localStorage.getItem("lang")}catch(e){}
+  var near=/^(ru|be|uk|kk|ky|uz|tg|tk|hy|az|mo)\b/i;
+  set(kept==="ru"||kept==="en"?kept:(navigator.languages||[navigator.language||"ru"]).some(function(x){return near.test(x)})?"ru":"en");
+  $("lang").onclick=function(){set(cur==="ru"?"en":"ru");try{localStorage.setItem("lang",cur)}catch(e){}};
+  var ua=navigator.userAgent;
+  if(/Android/i.test(ua)){
+    var g=document.querySelector(".get"),w=g.querySelector("[data-os=win]"),a=g.querySelector("[data-os=droid]");
+    g.insertBefore(a,w);a.classList.add("main");w.classList.remove("main");$("ways").classList.add("phone");
+  }else if(/iPhone|iPad|Macintosh/i.test(ua))$("apple").hidden=false;
+  fetch("https://raw.githubusercontent.com/MeduzaEd/gensh-game/main/update/phone.json").then(function(r){return r.ok?r.text():""}).then(function(s){
+    if(s){note=JSON.parse(s.replace(/^\uFEFF/,""));about()}
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>
