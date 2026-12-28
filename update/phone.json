@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.27.2102",
-    "code":  104524,
-    "url":  "https://github.com/MeduzaEd/gensh-game/releases/download/play/Whalewind-104524.apk",
-    "size":  95136321,
-    "sha256":  "7b3ce9624885abbaa51bfbf942497f81bcdb54ec82081dd7c1581af8a3e1881d",
-    "notes":  "С жителями можно говорить прямо в их окне: напишите своё или выберите вопрос, отвечает ИИ. Удобно в шлеме и на телефоне."
+    "version":  "2026.12.28.0806",
+    "code":  104591,
+    "url":  "https://github.com/MeduzaEd/gensh-game/releases/download/play/Whalewind-104591.apk",
+    "size":  95259113,
+    "sha256":  "7c28fdf1a7df8f2aabc6f30750222ce01c16cc382b34ddcd08c1a8a09241cc38",
+    "notes":  "animatios"
 }
